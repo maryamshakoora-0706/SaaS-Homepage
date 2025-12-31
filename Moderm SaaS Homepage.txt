@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NovaCloud – Modern SaaS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-950 text-white">
+
+<!-- Navbar -->
+<nav class="flex items-center justify-between px-8 py-5">
+  <h1 class="text-2xl font-bold text-indigo-400">NovaCloud</h1>
+  <div class="hidden md:flex space-x-8 text-slate-300">
+    <a href="#" class="hover:text-white">Features</a>
+    <a href="#" class="hover:text-white">Pricing</a>
+    <a href="#" class="hover:text-white">Docs</a>
+    <a href="#" class="hover:text-white">Contact</a>
+  </div>
+  <button class="bg-indigo-500 px-5 py-2 rounded-lg hover:bg-indigo-600">
+    Get Started
+  </button>
+</nav>
+
+<!-- Hero Section -->
+<section class="text-center px-6 py-24 max-w-5xl mx-auto">
+  <h2 class="text-5xl font-extrabold leading-tight">
+    Build Faster With <span class="text-indigo-400">Cloud-Powered SaaS</span>
+  </h2>
+  <p class="mt-6 text-slate-400 text-lg">
+    NovaCloud helps teams build, deploy, and scale products faster than ever.
+  </p>
+  <div class="mt-8 flex justify-center gap-4">
+    <button class="bg-indigo-500 px-8 py-3 rounded-lg font-semibold hover:bg-indigo-600">
+      Start Free Trial
+    </button>
+    <button class="border border-slate-700 px-8 py-3 rounded-lg hover:bg-slate-900">
+      Book Demo
+    </button>
+  </div>
+</section>
+
+<!-- Features -->
+<section class="bg-slate-900 py-20">
+  <div class="max-w-6xl mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center mb-12">Why Choose NovaCloud?</h3>
+
+    <div class="grid md:grid-cols-3 gap-10">
+      <div class="bg-slate-800 p-8 rounded-xl">
+        <h4 class="text-xl font-semibold mb-3 text-indigo-400">Fast Deployment</h4>
+        <p class="text-slate-400">Launch products in minutes with automated CI/CD pipelines.</p>
+      </div>
+
+      <div class="bg-slate-800 p-8 rounded-xl">
+        <h4 class="text-xl font-semibold mb-3 text-indigo-400">Secure by Design</h4>
+        <p class="text-slate-400">Enterprise-grade security and compliance built-in.</p>
+      </div>
+
+      <div class="bg-slate-800 p-8 rounded-xl">
+        <h4 class="text-xl font-semibold mb-3 text-indigo-400">Scalable Cloud</h4>
+        <p class="text-slate-400">Scale effortlessly as your user base grows.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Pricing -->
+<section class="py-20 px-6 max-w-6xl mx-auto">
+  <h3 class="text-3xl font-bold text-center mb-12">Simple Pricing</h3>
+
+  <div class="grid md:grid-cols-3 gap-10">
+    <div class="border border-slate-800 p-8 rounded-xl">
+      <h4 class="text-xl font-semibold mb-4">Starter</h4>
+      <p class="text-4xl font-bold mb-4">$0</p>
+      <p class="text-slate-400 mb-6">Perfect for individuals</p>
+      <button class="w-full border border-indigo-500 py-2 rounded-lg">
+        Get Started
+      </button>
+    </div>
+
+    <div class="bg-indigo-600 p-8 rounded-xl scale-105">
+      <h4 class="text-xl font-semibold mb-4">Pro</h4>
+      <p class="text-4xl font-bold mb-4">$29</p>
+      <p class="mb-6">Best for growing teams</p>
+      <button class="w-full bg-white text-indigo-600 py-2 rounded-lg font-semibold">
+        Start Trial
+      </button>
+    </div>
+
+    <div class="border border-slate-800 p-8 rounded-xl">
+      <h4 class="text-xl font-semibold mb-4">Enterprise</h4>
+      <p class="text-4xl font-bold mb-4">Custom</p>
+      <p class="text-slate-400 mb-6">For large organizations</p>
+      <button class="w-full border border-indigo-500 py-2 rounded-lg">
+        Contact Sales
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="bg-indigo-600 py-16 text-center">
+  <h3 class="text-3xl font-bold mb-4">Ready to Scale Your Product?</h3>
+  <p class="mb-6">Join thousands of teams building with NovaCloud.</p>
+  <button class="bg-white text-indigo-600 px-10 py-3 rounded-lg font-semibold">
+    Get Started Now
+  </button>
+</section>
+
+<!-- Footer -->
+<footer class="bg-slate-950 py-8 text-center text-slate-500">
+  © 2025 NovaCloud. All rights reserved.
+</footer>
+
+</body>
+</html>
